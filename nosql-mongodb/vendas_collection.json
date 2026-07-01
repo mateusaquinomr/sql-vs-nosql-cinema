@@ -1,0 +1,120 @@
+[
+  {
+    "_id": 1001,
+    "cliente": {
+      "nome": "Mateus",
+      "cpf": "12345678900"
+    },
+    "vendedor": {
+      "nome": "Juliana"
+    },
+    "pagamento": {
+      "tipo": "PIX",
+      "status": "Pago"
+    },
+    "data": "2026-07-05",
+    "valorTotal": 43.00,
+    "ingressos": [
+      {
+        "filme": "Meu Amigo Totoro",
+        "sessao": {
+          "data": "2026-07-05",
+          "horario": "14:00",
+          "idioma": "Dublado",
+          "sala": "Sala 1",
+          "cinema": {
+            "nome": "Cinema de Rua",
+            "cidade": "Fortaleza"
+          }
+        },
+        "poltrona": "D10",
+        "tipo": "Inteira",
+        "valor": 43.00
+      }
+    ]
+  },
+  {
+    "_id": 1002,
+    "cliente": {
+      "nome": "Isaque",
+      "cpf": "98765432100"
+    },
+    "vendedor": {
+      "nome": "Carlos"
+    },
+    "pagamento": {
+      "tipo": "Cartao",
+      "status": "Pago"
+    },
+    "data": "2026-07-06",
+    "valorTotal": 65.00,
+    "ingressos": [
+      {
+        "filme": "Princesa Mononoke",
+        "sessao": {
+          "data": "2026-07-06",
+          "horario": "20:00",
+          "idioma": "Legendado",
+          "sala": "Sala 1",
+          "cinema": {
+            "nome": "Cinema de Shopping",
+            "cidade": "Fortaleza"
+          }
+        },
+        "poltrona": "F05",
+        "tipo": "Inteira",
+        "valor": 43.00
+      },
+      {
+        "filme": "Princesa Mononoke",
+        "sessao": {
+          "data": "2026-07-06",
+          "horario": "20:00",
+          "idioma": "Legendado",
+          "sala": "Sala 1",
+          "cinema": {
+            "nome": "Cinema de Shopping",
+            "cidade": "Fortaleza"
+          }
+        },
+        "poltrona": "F06",
+        "tipo": "Meia",
+        "valor": 22.00
+      }
+    ]
+  },
+  {
+    "_id": 1003,
+    "cliente": {
+      "nome": "Caio",
+      "cpf": "45678912300"
+    },
+    "vendedor": {
+      "nome": "Juliana"
+    },
+    "pagamento": {
+      "tipo": "Dinheiro",
+      "status": "Pago"
+    },
+    "data": "2026-07-07",
+    "valorTotal": 21.75,
+    "ingressos": [
+      {
+        "filme": "Túmulo dos Vagalumes",
+        "sessao": {
+          "data": "2026-07-07",
+          "horario": "21:00",
+          "idioma": "Legendado",
+          "sala": "Sala 2",
+          "cinema": {
+            "nome": "Cinema de Shopping",
+            "cidade": "Fortaleza"
+          }
+        },
+        "poltrona": "A01",
+        "tipo": "Meia",
+        "valor": 21.75
+      }
+    ]
+  }
+]
